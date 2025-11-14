@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XADS Mağaza Kategorileri</title>
+  <link rel="icon" type="image/png" href="wdasdsad.png">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: radial-gradient(circle at center, #031628, #010b12);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* Navbar */
+    nav {
+      background: rgba(3, 22, 40, 0.8);
+      backdrop-filter: blur(6px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #ff4444;
+      letter-spacing: 1px;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 40px;
+      padding: 0;
+      margin: 0;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    nav ul li a:hover {
+      color: #ff4444;
+    }
+
+    /* Mağaza Başlık */
+    .store-header {
+      text-align: center;
+      margin-top: 80px;
+      margin-bottom: 40px;
+    }
+    .store-header h2 {
+      font-size: 46px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .store-header p {
+      color: #a8c3d9;
+      font-size: 18px;
+    }
+
+    /* Mağaza Kutuları */
+    .store-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+      padding: 0 80px 80px 80px;
+    }
+    .store-item {
+      background: #072235;
+      border: 3px solid #0f3a59;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+    .store-item:hover {
+      transform: scale(1.03);
+      border-color: #ff4444;
+      box-shadow: 0 0 20px rgba(255, 68, 68, 0.2);
+    }
+    .store-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+    }
+    .store-info {
+      padding: 20px;
+      text-align: center;
+    }
+    .store-info h3 {
+      margin: 0;
+      font-size: 22px;
+      color: white;
+    }
+    .store-info a {
+      display: inline-block;
+      margin-top: 8px;
+      text-decoration: none;
+      color: #9ec8ff;
+      font-size: 14px;
+    }
+    .store-info a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: #999;
+      padding: 25px;
+      background: #031628;
+      border-top: 1px solid #082940;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>XADS</h1>
+    <ul>
+      <li><a href="https://discord.gg/jrqD9xtkNS">Destek</a></li>
+    </ul>
+  </nav>
+
+  <!-- Başlık -->
+  <div class="store-header">
+    <h2>🛒 Mağaza</h2>
+    <p>Oyunda Rank Atlamanız İçin Satın Alabilecekleriniz</p>
+  </div>
+
+  <!-- Mağaza Grid -->
+  <div class="store-grid">
+
+
+    <div class="store-item">
+      <img src="" alt="Towny">
+      <div class="store-info">
+        <h3>TOWNY</h3>
+        <a href="https://alic1eroyall.github.io/xadsmctown/">Özelliklere Git =></a>
+      </div>
+    </div>
+
+   
+
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 XADS Network Tüm Hakları Gizlidir |
+  </footer>
+
+</body>
+</html>
